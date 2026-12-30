@@ -7,9 +7,10 @@
 Proiect static pentru GitHub Pages. Sursa publicată este rădăcina ramurii `main`. Nu are nevoie de compilare, sistem de conturi, servicii de formulare sau chei API. Nu instalează module de urmărire. Imaginile și fonturile sunt locale.
 
 - [Cum te ajut](https://rubin-rgpb.github.io/#expertiza) oferă patru situații concrete și câte o verificare utilă.
+- [Cum lucrez](https://rubin-rgpb.github.io/#metoda) explică trei etape ale colaborării.
 - [Exemplul](https://rubin-rgpb.github.io/#exemplu) descrie o cofetărie ipotetică. Toate prețurile sunt ilustrative.
 - [Calculatorul](https://rubin-rgpb.github.io/#calculator) compară suma care rămâne după costurile variabile, înainte și după o reducere. Prețul redus se rotunjește la un ban. Volumul se raportează la zece comenzi inițiale, iar numărul necesar de comenzi se rotunjește în sus.
-- [Despre mine](https://rubin-rgpb.github.io/#despre) și [RGPBusiness](https://rubin-rgpb.github.io/#rgpb) separă profilul personal de activitatea echipei. Fragmentul citat trimite la [recomandarea publică a Elena'S Secret](https://www.facebook.com/Frumusetea.Ta.Conteaza/posts/pfbid02xj6UrkczxAUuL15JxinWmqCivivR2wX5uo6ctkg7GYxHzJowdPm8vsoedRJf9Lybl).
+- [Despre mine](https://rubin-rgpb.github.io/#despre) și [RGPBusiness](https://rubin-rgpb.github.io/#rgpb) separă profilul personal de activitatea echipei. Secțiunea despre colaborare arată ce se stabilește înainte de lucru; nu prezintă testimoniale necoroborate.
 - [Contact](https://rubin-rgpb.github.io/#contact) deschide canalul ales de vizitator. Mesajele sugerate pot fi copiate sau deschise ca schițe în aplicația de e-mail. Vizitatorul decide ce trimite. Datele din calculator nu se salvează și nu intră în mesaje.
 
 ## Întreținere
