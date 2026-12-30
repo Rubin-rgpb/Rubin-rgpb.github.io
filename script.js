@@ -98,6 +98,12 @@ function initNavigation() {
     toggle.setAttribute('aria-expanded', String(open));
     toggle.setAttribute('aria-label', open ? 'Închide meniul' : 'Deschide meniul');
   }
+  document.querySelectorAll('[data-open]').forEach(link => {
+    link.addEventListener('click', () => {
+      const details = document.getElementById(link.dataset.open);
+      if (details) details.open = true;
+    });
+  });
   toggle.hidden = false;
   toggle.addEventListener('click', () => menu(toggle.getAttribute('aria-expanded') !== 'true'));
   document.addEventListener('click', e => {
