@@ -1,53 +1,25 @@
-# Rubin GP — Personal Website (v1.0)
+# Rubin GP · O altă viziune
 
-**Public language:** Romanian (Moldova/Romania).  
-**Type:** static personal presentation website — HTML/CSS/vanilla JS; no accounts, no database, no trackers, no external API, no recurring hosting costs on GitHub Pages (eligible public repo).
+[Pagina principală](https://rubin-rgpb.github.io/) a lui Rubin GP, specialist în dezvoltarea și optimizarea afacerilor din Chișinău.
 
-## What is included
+## Site personal în limba română
 
-- Hero portrait, positioning and contact CTA.
-- About Rubin GP and personal principles.
-- Four competence areas (strategy, marketing, sales, systems).
-- RGPBusiness explained as a separate professional project (not confused with the personal identity).
-- Process, human/personal perspective, social/contact links.
-- Responsive mobile navigation, accessible anchor navigation, semantic HTML, text email copy action, SVG favicon, Open Graph, Person JSON-LD, optimized WebP portrait.
+Proiect static pentru GitHub Pages. Sursa publicată este rădăcina ramurii `main`. Nu are nevoie de compilare, sistem de conturi, servicii de formulare sau chei API. Nu instalează module de urmărire. Imaginile și fonturile sunt locale.
 
-## Grounding and publication controls
+- [Cum te ajut](https://rubin-rgpb.github.io/#expertiza) oferă patru situații concrete și câte o verificare utilă.
+- [Exemplul](https://rubin-rgpb.github.io/#exemplu) descrie o cofetărie ipotetică. Toate prețurile sunt ilustrative.
+- [Calculatorul](https://rubin-rgpb.github.io/#calculator) compară suma care rămâne după costurile variabile, înainte și după o reducere. Prețul redus se rotunjește la un ban. Volumul se raportează la zece comenzi inițiale, iar numărul necesar de comenzi se rotunjește în sus.
+- [Despre mine](https://rubin-rgpb.github.io/#despre) și [RGPBusiness](https://rubin-rgpb.github.io/#rgpb) separă profilul personal de activitatea echipei. Fragmentul citat trimite la [recomandarea publică a Elena'S Secret](https://www.facebook.com/Frumusetea.Ta.Conteaza/posts/pfbid02xj6UrkczxAUuL15JxinWmqCivivR2wX5uo6ctkg7GYxHzJowdPm8vsoedRJf9Lybl).
+- [Contact](https://rubin-rgpb.github.io/#contact) deschide canalul ales de vizitator. Mesajele sugerate pot fi copiate sau deschise ca schițe în aplicația de e-mail. Vizitatorul decide ce trimite. Datele din calculator nu se salvează și nu intră în mesaje.
 
-Content is based on the user's current Rubin GP Master Context v2.2, user-supplied branding preferences and other account information, plus publicly accessible LinkedIn. It makes **no claims about clients, case-study results, years of experience, formal degrees, revenue or guaranteed business outcomes**.
+## Întreținere
 
-**Contacts requiring final profile check before broad promotion:**
-- Instagram `https://www.instagram.com/rubingpsocial/` appears in prior account notifications, live status could not be independently checked.
-- Facebook `https://www.facebook.com/Rubyn.G.Freeman` appears as the personal website in the indexed Rubin GP LinkedIn profile, live status could not be independently checked due to Facebook access restrictions.
-- LinkedIn `https://md.linkedin.com/in/rubin-gp-0a3654163` was found in public search.
-- Email `rubin.gpb@gmail.com` was explicitly provided by the user.
+Conținutul, datele structurate și metadatele pentru distribuire se află în `index.html`. Aspectul se află în `styles.css`, iar interacțiunile și calculele în `script.js`. La schimbarea adresei publice, actualizează adresa canonică, Open Graph și JSON-LD.
 
-Portrait was cropped from an image appearing on the user's publicly shared Facebook story screenshot, stripped of screenshot UI. If this is AI-edited or AI-generated imagery, it should not be represented as documentary evidence of an actual business event. The site only uses it as a portrait, not to assert any event.
+Pentru verificarea calculelor rulează `node tests/calculator.cjs` din rădăcina proiectului. Verifică și meniul pe ecrane înguste, legăturile interne, cele patru situații și copierea fără permisiuni pentru clipboard.
 
-## Test
+## Imagini și caractere
 
-Run a local static server:
+Semnătura Rubin GP este versiunea Champagne Gold din identitatea vizuală a brandului. Portretul de copertă a fost realizat cu ajutorul IA pe baza fotografiilor lui Rubin GP. Fotografia din secțiunea personală provine din ediția anterioară a site-ului. Ilustrația cu tortul a fost generată pentru exemplul de vânzare. Aceste imagini nu documentează o întâlnire cu un client.
 
-```
-python3 -m http.server 8000
-```
-
-Then open `http://localhost:8000/`. No build step. Review on 360px, 390px and desktop. Test menu open/close, anchors, email link/copy and all external social destinations.
-
-## Deploy — GitHub Pages
-
-Create a **new empty** repository `Rubin-rgpb.github.io` for a short default URL `https://rubin-rgpb.github.io/`. Push **contents** of this folder to the main branch (not parent folder). In repository Settings → Pages, choose source **Deploy from a branch**, branch `main`, folder `/ (root)`; confirm HTTPS deployment. This is independent from `RubinGP-Today` and `rgpb-founder-command-center`.
-
-**Custom domain later:** Register a domain the user owns (e.g. `rubingp.com` only if available), configure its DNS records and set the same domain in GitHub Pages settings. Do not place a `CNAME` file without actual ownership.
-
-## Visual system
-
-Midnight ink `#0D1321`, warm ivory `#F5F1E8`, burgundy red `#AD3849`, muted champagne `#C9A66B`; Manrope + Lora with system font fallbacks. Note that the full `Rubin_GP_Identity_v2_1` source artifacts were not found in the accessible Library, so treat this as a closely aligned **working design**, not proof of identical final brand kit implementation.
-
-## Privacy
-
-No client-side contact form, no analytics, no cookies created by site JavaScript. The email copy control uses browser clipboard permission and falls back to showing the email.
-
-## Version and status
-
-v1.0 — finished static website package. Not a verified live deployment until the separate GitHub repository is created, uploaded and Pages confirms the public URL.
+Manrope și Lora sunt furnizate local în format WOFF2. Licențele SIL Open Font License se află în [manrope-OFL.txt](assets/fonts/manrope-OFL.txt) și [lora-OFL.txt](assets/fonts/lora-OFL.txt).
