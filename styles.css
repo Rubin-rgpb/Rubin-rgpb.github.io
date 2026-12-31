@@ -476,3 +476,7 @@ footer span{color:#c2c1bf}
 @media(max-width:62rem){.example .split{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(1rem,3vw,2.4rem)}.lead-map{padding:1.25rem}.lead-map-list li{grid-template-columns:1.6rem minmax(0,1fr) auto;gap:.5rem}}
 @media(max-width:45rem){.example .split{grid-template-columns:1fr;gap:1.8rem}.lead-map{max-width:none;padding:1.4rem}.lead-map-list li{font-size:1rem}.lead-map figcaption{gap:1rem}}
 @media(max-width:22rem){.lead-map{padding:1rem}.lead-map-list li{grid-template-columns:1.4rem minmax(0,1fr) auto;gap:.4rem}.lead-map-count{font-size:1.35rem}.lead-map-percentage{font-size:.85rem}}
+
+/* Portrait release: retain editorial negative space, preserve full working portrait on phones. */
+.hero-media:after{background:linear-gradient(90deg,#000 0%,#000e 18%,#000b 34%,#0006 49%,transparent 64%),linear-gradient(0deg,#000e,transparent 42%)}
+@media(max-width:45rem){.hero-media img{object-position:50% 9%}.hero-media:after{background:linear-gradient(0deg,#000 0%,#000a 13%,#0001 38%,transparent 55%)}.about-figure img{aspect-ratio:4/5;object-fit:cover;object-position:50% 50%}}
