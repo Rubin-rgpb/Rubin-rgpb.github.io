@@ -458,3 +458,21 @@ footer span{color:#c2c1bf}
 @media(max-width:22rem){.hero .actions .btn{font-size:.82rem}.method .btn{font-size:.84rem}.hero-title{font-size:.79rem!important}}
 
 .about-copy .personal-motto{font:italic 400 clamp(1.25rem,2vw,1.65rem)/1.4 Lora,Georgia,serif;color:var(--wine);border-left:2px solid var(--wine);padding-left:1rem;max-width:24em}
+
+/* Practical example: illustrative enquiries, not a performance claim. */
+.lead-map{min-width:0;border:1px solid #ffffff31;background:linear-gradient(150deg,#ffffff09,#0d1321 78%);padding:clamp(1.5rem,3.8vw,3.8rem)}
+.lead-map figcaption{display:flex;gap:.9rem;align-items:baseline;flex-wrap:wrap;padding-bottom:1.15rem;border-bottom:1px solid #ffffff29}
+.lead-map-total{font-size:clamp(3.6rem,6vw,6rem);font-weight:700;letter-spacing:-.085em;line-height:1;color:var(--paper);font-variant-numeric:tabular-nums}
+.lead-map-label{font-size:.92rem;font-weight:700;letter-spacing:.12em;color:var(--gold)}
+.lead-map-segments{display:grid;grid-template-columns:50fr 30fr 20fr;gap:3px;height:1rem;margin:1.7rem 0}
+.lead-map-segments span:nth-child(1){background:#959da9}
+.lead-map-segments span:nth-child(2){background:#88734e}
+.lead-map-segments span:nth-child(3){background:var(--gold)}
+.lead-map-list{list-style:none;padding:0;margin:0}
+.lead-map-list li{display:grid;grid-template-columns:2rem minmax(0,1fr) auto;align-items:center;gap:.65rem;padding:1.1rem 0;border-bottom:1px solid #ffffff22;font-size:1rem;line-height:1.35;color:var(--paper)}
+.lead-map-list li:last-child{border-bottom:0;color:var(--gold)}
+.lead-map-count{font-weight:700;font-size:1.65rem;line-height:1;font-variant-numeric:tabular-nums}
+.lead-map-percentage{color:#d4d0c9;font-size:.92rem;font-variant-numeric:tabular-nums}
+@media(max-width:62rem){.example .split{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(1rem,3vw,2.4rem)}.lead-map{padding:1.25rem}.lead-map-list li{grid-template-columns:1.6rem minmax(0,1fr) auto;gap:.5rem}}
+@media(max-width:45rem){.example .split{grid-template-columns:1fr;gap:1.8rem}.lead-map{max-width:none;padding:1.4rem}.lead-map-list li{font-size:1rem}.lead-map figcaption{gap:1rem}}
+@media(max-width:22rem){.lead-map{padding:1rem}.lead-map-list li{grid-template-columns:1.4rem minmax(0,1fr) auto;gap:.4rem}.lead-map-count{font-size:1.35rem}.lead-map-percentage{font-size:.85rem}}
