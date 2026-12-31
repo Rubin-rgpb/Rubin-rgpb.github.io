@@ -133,7 +133,18 @@ function initNavigation() {
   window.addEventListener('scroll',highlight,{passive:true});
   window.addEventListener('resize',highlight);
   highlight();
-  document.getElementById('year').textContent = new Intl.DateTimeFormat('ro-MD',{year:'numeric',timeZone:'Europe/Chisinau'}).format(new Date());
+}
+
+// The copyright dates record the published editions, not the visitor's calendar.
+function formatReleaseYears(firstYear, lastYear) {
+  if (!/^\d{4}$/.test(firstYear) || !/^\d{4}$/.test(lastYear) || Number(lastYear) < Number(firstYear)) return null;
+  return firstYear === lastYear ? firstYear : firstYear + '–' + lastYear;
+}
+
+function initReleaseYear() {
+  const year = document.getElementById('year');
+  const formatted = formatReleaseYears(year.dataset.firstYear, year.dataset.lastReleaseYear);
+  if (formatted !== null) year.textContent = formatted;
 }
 
 function initContact() {
@@ -183,6 +194,7 @@ function initContact() {
 }
 
 if (typeof document !== 'undefined') {
+  initReleaseYear();
   initNavigation();
   initContact();
   initCalculator();

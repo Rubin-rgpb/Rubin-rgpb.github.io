@@ -24,7 +24,7 @@
   <link rel="preload" href="assets/fonts/manrope-bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/lora-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css?v=3.2">
-  <script src="script.js?v=3.1" defer></script>
+  <script src="script.js?v=3.2" defer></script>
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
@@ -287,7 +287,7 @@
     <div class="wrap">
       <div class="eyebrow"><span class="rule"></span>Contact<span class="rule"></span></div>
       <h2 id="contact-title">Mă lași să arunc un ochi<br> și la <em>afacerea ta?</em></h2>
-      <p class="intro">Ai o afacere sau doar o idee? Scrie-mi ce ai vrea să construiești sau să îmbunătățești. Dacă ai deja o pagină, trimite-mi și linkul. Începem de acolo.</p>
+      <p class="intro">Spune-mi ce ai vrea să îmbunătățești sau ce idee ai în minte. Dacă ai o pagină, trimite-mi și linkul.</p>
       <div class="draft" hidden id="draft">
         <p id="draft-text"></p>
         <button class="inline" id="copy-text" type="button">Copiază mesajul</button>
@@ -309,7 +309,8 @@
 </main>
 <footer>
   <div class="wrap">
-    <span>© <span id="year">2026</span> Rubin GP · Chișinău, Moldova</span>
+    <!-- First public release is fixed. At the first substantive release in a new year update data-last-release-year and the fallback text together. Never use the visitor clock. -->
+    <span>© <span id="year" data-first-year="2026" data-last-release-year="2026">2026</span> Rubin GP · Chișinău, Moldova</span>
     <div><a href="https://www.facebook.com/RealRubinGP/">Facebook</a><a href="https://www.instagram.com/rubin_gp/">Instagram</a><a href="https://www.threads.com/@rubin_gp">Threads</a><a href="https://www.linkedin.com/in/rubin-gp-2b1930459/">LinkedIn</a></div>
     <a href="#top">Înapoi sus</a>
   </div>
