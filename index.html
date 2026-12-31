@@ -23,7 +23,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="assets/fonts/manrope-bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/lora-italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=3.1">
+  <link rel="stylesheet" href="styles.css?v=3.2">
   <script src="script.js?v=3.1" defer></script>
   <script type="application/ld+json">
   {
@@ -142,7 +142,7 @@
             <h3>Ce află clientul din răspunsul tău?</h3>
             <p>Recitește ultimele zece conversații care s-au oprit după preț. Clientul află ce primește, când și ce are de făcut ca să comande?</p>
             <p>Încearcă o variantă mai concretă. Compară câte discuții ajung la o comandă confirmată.</p>
-            <a href="#exemplu" class="inline">Vezi cum aș răspunde</a>
+            <a href="#exemplu" class="inline">Vezi ce aș verifica mai întâi</a>
             <a class="inline" href="#contact" data-topic="De la mesaj la comandă">Discutăm despre vânzări</a>
           </div>
         </details>
@@ -183,23 +183,28 @@
   </section>
   <section class="example section" id="exemplu" aria-labelledby="example-title">
     <div class="wrap split">
-      <figure class="photo">
-        <img loading="lazy" src="assets/medovik.webp" alt="Tort Medovik cu zmeură, pregătit pentru ridicare" width="900" height="1125">
+      <figure class="lead-map" aria-labelledby="lead-map-title">
+        <figcaption id="lead-map-title"><span class="lead-map-total">10</span><span class="lead-map-label">SOLICITĂRI</span></figcaption>
+        <div class="lead-map-segments" aria-hidden="true"><span></span><span></span><span></span></div>
+        <ul class="lead-map-list">
+          <li><span class="lead-map-count">5</span><span>Fără răspuns</span><span class="lead-map-percentage" aria-hidden="true">50%</span></li>
+          <li><span class="lead-map-count">3</span><span>Discuții oprite după preț</span><span class="lead-map-percentage" aria-hidden="true">30%</span></li>
+          <li><span class="lead-map-count">2</span><span>Comenzi confirmate</span><span class="lead-map-percentage" aria-hidden="true">20%</span></li>
+        </ul>
       </figure>
       <div class="case-copy">
         <div class="eyebrow"><span class="rule"></span>Exemplu practic</div>
-        <h2 id="example-title">„Cât costă un tort <em>pentru sâmbătă?”</em></h2>
-        <p class="intro">Imaginează-ți o cofetărie din Chișinău. Clientul întreabă de preț, dar probabil vrea să știe și dacă mai are timp să comande.</p>
+        <h2 id="example-title">Ai nevoie de mai multă reclamă? <em>Nu neapărat.</em></h2>
+        <p class="intro">Să presupunem că într-o săptămână primești zece solicitări de la potențiali clienți. La cinci nu ai răspuns, trei s-au oprit după ce ai comunicat prețul, iar două s-au încheiat cu o comandă.</p>
         <div class="reply">
-          <h3>Un răspuns scurt</h3>
-          <p>„350 de lei kilogramul.”</p>
+          <h3>Ce aș verifica?</h3>
+          <p>Mai întâi, unde se opresc solicitările și de ce. Faptul că un client nu mai răspunde după ce află prețul nu înseamnă neapărat că prețul e prea mare.</p>
         </div>
         <div class="reply improved">
-          <h3>Cum aș răspunde eu</h3>
-          <p>„Bună ziua! Pentru sâmbătă mai putem pregăti un Medovik de 2 kg, la 700 de lei. Îl puteți ridica din Botanica după ora 11. Pentru câte persoane doriți tortul?”</p>
+          <h3>Ce aș schimba mai întâi?</h3>
+          <p>Aș pune toate solicitările într-o singură listă, cu un termen de răspuns pentru fiecare. În săptămâna următoare aș urmări câte primesc răspuns la timp și câte ajung la o comandă confirmată.</p>
         </div>
-        <p class="observation">Prețul a rămas același. Acum omul știe cât îl costă tortul, când îl poate lua și de unde.</p>
-        <small>Exemplu de calcul, cu prețuri ipotetice în lei moldovenești.</small>
+        <p class="observation">Înainte să plătești pentru a atrage mai mulți oameni, merită să vezi unde îi pierzi pe cei care deja te caută.</p>
       </div>
     </div>
   </section>
@@ -209,7 +214,7 @@
         <div class="eyebrow"><span class="rule"></span>Calculator de reduceri</div>
         <h2 id="calc-title">Cât te costă <em>o reducere?</em></h2>
         <p class="intro">Dacă dai o reducere, câte comenzi în plus îți trebuie ca să-ți rămână aceeași sumă după costurile variabile?</p>
-        <p>În exemplul cu tortul, la fiecare comandă cheltui 490 de lei. Poți înlocui cifrele cu ale tale.</p>
+        <p>Să presupunem că vinzi un produs cu 700 de lei și ai costuri variabile de 490 de lei pentru fiecare comandă. Poți înlocui cifrele cu ale tale.</p>
         <details class="explanation">
           <summary>Cum se face calculul?</summary>
           <p>Din prețul unei comenzi scad costurile care apar odată cu ea, de exemplu ingredientele, ambalajul și livrarea plătită de tine. Fac același calcul la prețul redus.</p>
